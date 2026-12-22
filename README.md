@@ -126,14 +126,9 @@ Our first playable vertical slice introduces players to the fundamental mechanic
 
 | Version | Milestone |
 | :--- | :--- |
-| v0.0.49.20 | Project Renewal |
-| v0.0.49.21 | Project Purification |
-| v0.0.49.22 | Combat & Navigation Refinement |
-| v0.0.49.23 | Visual Identity |
-| v0.0.49.24 | The Contender's Journey |
-| v0.0.49.25 | Final Convergence |
-| **v0.0.50.0** | **The First Invocation** |
-| v0.0.51.0 | Performance & Optimization |
+| v0.0.49.20 | Tutorial Complete |
+| **v0.0.50.0** | single player complete|
+
 
 ### Road to Release
 
@@ -184,11 +179,6 @@ Feedback is welcome regarding:
 - Audio and visual presentation
 - Collection and progression
 - Overall enjoyment
-
-[Report a Bug or Submit Feedback](../../issues)
-
-Please include your game version, operating system,
-hardware specifications, and a description of the issue.
 
 ---
 
